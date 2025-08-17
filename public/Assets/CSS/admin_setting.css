@@ -1,0 +1,115 @@
+/* Container */
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 15px;
+}
+
+/* Cards */
+.profile-card {
+    background-color: #121212;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.7);
+    margin-bottom: 30px;
+    overflow: hidden;
+}
+
+.card-header {
+    padding: 15px 20px;
+}
+
+.primary-bg {
+    background-color: #007bff; /* Bootstrap primary blue */
+    color: white;
+}
+
+.warning-bg {
+    background-color: #ffc107; /* Bootstrap warning yellow */
+    color: #212529; /* dark text */
+}
+
+.card-header h4 {
+    margin: 0;
+}
+
+/* Card body */
+.card-body {
+    padding: 20px;
+}
+
+.dark-bg {
+    background-color: #1e1e1e;
+}
+
+.light-text {
+    color: #f5f5f5;
+}
+
+/* Form groups */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="password"],
+input[type="file"] {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #444;
+    border-radius: 4px;
+    background-color: #222;
+    color: #eee;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus,
+input[type="file"]:focus {
+    outline: none;
+    border-color: #007bff;
+}
+
+/* Buttons */
+button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-success {
+    background-color: #28a745;
+    color: white;
+}
+
+.btn-success:hover {
+    background-color: #218838;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    color: white;
+}
+
+.btn-danger:hover {
+    background-color: #c82333;
+}
+
+/* Profile photo preview */
+.profile-photo {
+    display: block;
+    margin-top: 10px;
+    max-width: 100px;
+    border-radius: 6px;
+    border: 1px solid #444;
+}

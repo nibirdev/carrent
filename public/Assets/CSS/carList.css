@@ -1,0 +1,241 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #f8f8f8;
+    color: #333;
+}
+
+/* ===== Banner ===== */
+.banner {
+    background: url("/Assets/Images/assets/carone.jpg") center/cover no-repeat;
+
+    height: 250px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner-overlay {
+    background: rgba(0, 0, 0, 0.5);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner-overlay h1 {
+    font-size: 4.5rem;
+    font-weight: bold;
+    color: hwb(0 100% 0%);
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== Filter Section ===== */
+.filter-section {
+    background: #111;
+    padding: 15px 20px;
+    margin: 20px auto;
+    border-radius: 8px;
+    max-width: 1200px;
+    display: flex;
+    justify-content: center;
+}
+
+.filter-section form {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.filter-section select,
+.filter-section button {
+    padding: 10px 15px;
+    border-radius: 6px;
+    border: none;
+    font-size: 1rem;
+}
+
+.filter-section select {
+    background: #fff;
+    color: #333;
+    cursor: pointer;
+}
+
+.filter-section button {
+    background: #eab308;
+    color: #111;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.filter-section button:hover {
+    background: #fff;
+    color: #111;
+    border: 1px solid #eab308;
+}
+
+/* ===== Car Listing ===== */
+.car-listing {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+.car-card {
+    display: flex;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.car-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.car-img {
+    width: 40%;
+    object-fit: cover;
+}
+
+.car-details {
+    padding: 20px;
+    flex: 1;
+}
+
+.car-title {
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.car-meta {
+    font-size: 0.95rem;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.highlight {
+    color: #eab308; /* Yellow */
+    font-weight: 600;
+}
+
+.car-rating {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.stars {
+    color: #f5a623;
+}
+
+.reviews {
+    color: red;
+    font-size: 0.9rem;
+}
+
+.price {
+    margin-left: auto;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #111;
+}
+
+.car-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 15px;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.car-features span i {
+    margin-right: 5px;
+    color: #111;
+}
+
+.car-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.location {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.9rem;
+}
+
+.owner {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+}
+
+.distance {
+    background: #0ea5e9;
+    color: #fff;
+    padding: 2px 8px;
+    border-radius: 5px;
+    font-size: 0.8rem;
+}
+
+.rent-btn {
+    background: #111;
+    color: #fff;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.rent-btn:hover {
+    background: #eab308;
+    color: #111;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .car-card {
+        flex-direction: column;
+    }
+
+    .car-img {
+        width: 100%;
+        height: 220px;
+    }
+}

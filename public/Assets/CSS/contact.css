@@ -1,0 +1,238 @@
+/* Contact Us Hero */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+.contact-hero {
+    position: relative;
+    height: 300px;
+    background: url("images/about2.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    overflow: hidden;
+}
+
+.contact-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.contact-content {
+    position: relative;
+    z-index: 2;
+    animation: fadeInUp 1s ease-out;
+}
+
+.contact-content h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.contact-content p {
+    font-size: 1rem;
+    color: #ffb400;
+}
+
+.contact-content a {
+    color: #ddd;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.contact-content a:hover {
+    color: #e69500;
+}
+
+/* Animation */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ----------------------------Contact Section------------------------- */
+.contact-section {
+    padding: 80px 10%;
+    background: #fff;
+    font-family: "Poppins", sans-serif;
+}
+
+.contact-container {
+    display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+/* Left: Form */
+.contact-form {
+    flex: 1;
+    min-width: 320px;
+}
+
+.contact-form h5 {
+    color: #ffb400;
+    font-size: 14px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.contact-form h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+
+.contact-form .form-row {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    flex: 1;
+    padding: 14px;
+    border: 2px solid #eee;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #ffb400;
+    box-shadow: 0 0 8px rgba(255, 180, 0, 0.4);
+}
+
+.contact-form textarea {
+    width: 100%;
+    min-height: 120px;
+    resize: none;
+    margin-bottom: 15px;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.form-buttons .btn {
+    flex: 1;
+    padding: 14px;
+    border: none;
+    font-weight: 600;
+    text-transform: uppercase;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.send {
+    background: #ffb400;
+    color: #000;
+}
+
+.send:hover {
+    background: #e69500;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(255, 180, 0, 0.4);
+}
+
+.reset {
+    background: #000;
+    color: #fff;
+}
+
+.reset:hover {
+    background: #333;
+    transform: translateY(-3px);
+}
+
+/* Right: Info */
+.contact-info {
+    flex: 1;
+    min-width: 320px;
+}
+
+.contact-info h5 {
+    color: #ffb400;
+    font-size: 14px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.contact-info h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.contact-info p {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.info-box {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #fafafa;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    transition: all 0.5s ease;
+    cursor: pointer;
+}
+
+.info-box:hover {
+    transform: translateX(5px);
+    color: #000;
+}
+
+.info-box .icon {
+    background: #ffb400;
+    color: #000;
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    transition: all 0.3s ease;
+}
+
+.info-box:hover .icon {
+    background: #000;
+    color: #ffb400;
+}
+
+.info-box h4 {
+    font-size: 16px;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.info-box p {
+    font-size: 14px;
+    margin: 0;
+}

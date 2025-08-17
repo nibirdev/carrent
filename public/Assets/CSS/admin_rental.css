@@ -1,0 +1,33 @@
+.full-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.full-table th,
+.full-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+.full-table th {
+    background-color: #f5f5f5;
+    font-weight: bold;
+}
+
+.badge-warning {
+    padding: 4px 8px;
+    background-color: orange;
+    color: white;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.badge-success {
+    padding: 4px 8px;
+    background-color: green;
+    color: white;
+    border-radius: 5px;
+    font-size: 12px;
+}
